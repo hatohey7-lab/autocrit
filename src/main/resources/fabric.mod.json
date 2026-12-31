@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "autocrit",
+  "version": "1.0.0",
+  "name": "AutoCrit",
+  "environment": "client",
+  "entrypoints": { "client": ["com.ornek.autocrit.AutoCrit"] },
+  "mixins": ["autocrit.mixins.json"],
+  "depends": { "minecraft": "1.21.1", "fabricloader": ">=0.16.0", "fabric-api": "*", "java": ">=21" }
+}
